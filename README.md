@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 🇮🇳 MSME SECTOR IN INDIA
 
 ### Growth • Employment • GDP Contribution • International Trade
@@ -6,10 +6,6 @@
 **A Power BI dashboard exploring the economic role, performance and
 structural challenges of Micro, Small and Medium Enterprises in India.**
 
-`<img src="https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>`{=html}
-`<img src="https://img.shields.io/badge/Focus-Indian%20Economy-176B87?style=for-the-badge"/>`{=html}
-`<img src="https://img.shields.io/badge/Analysis-Economic%20%26%20Trade-245953?style=for-the-badge"/>`{=html}
-:::
 
 ------------------------------------------------------------------------
 
