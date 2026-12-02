@@ -1,48 +1,39 @@
 
-# 🇮🇳 MSME SECTOR IN INDIA
+<div align="center">
 
+# 🇮🇳 MSME SECTOR IN INDIA
 ### Growth • Employment • GDP Contribution • International Trade
 
-**A Power BI dashboard exploring the economic role, performance and
-structural challenges of Micro, Small and Medium Enterprises in India.**
+**A Power BI dashboard exploring the economic role, performance and structural challenges of Micro, Small and Medium Enterprises in India.**
 
+<img src="https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Focus-Indian%20Economy-176B87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Analysis-Economic%20%26%20Trade-245953?style=for-the-badge"/>
 
-------------------------------------------------------------------------
+</div>
+
+---
 
 ## 📌 Project Overview
 
-Micro, Small and Medium Enterprises (MSMEs) form an important part of
-India's productive economy. They contribute to output, employment,
-entrepreneurship and exports, while connecting local businesses with
-domestic and international markets.
+Micro, Small and Medium Enterprises (MSMEs) form an important part of India's productive economy. They contribute to output, employment, entrepreneurship and exports, while connecting local businesses with domestic and international markets.
 
-This interactive Power BI project examines the MSME sector through
-multiple economic dimensions. It brings together indicators on
-government expenditure, GDP contribution, enterprise growth, employment,
-state-level distribution and international trade.
+This interactive Power BI project examines the MSME sector through multiple economic dimensions. It brings together indicators on government expenditure, GDP contribution, enterprise growth, employment, state-level distribution and international trade.
 
-The objective is to move beyond viewing MSMEs simply as a count of
-registered enterprises and explore how the sector contributes to
-economic activity, where it is concentrated, and what constraints may
-affect its ability to grow.
+The objective is to move beyond viewing MSMEs simply as a count of registered enterprises and explore how the sector contributes to economic activity, where it is concentrated, and what constraints may affect its ability to grow.
 
-## 🎯 Research Questions
+## 🎯 Project Objectives
 
--   How has the MSME sector's contribution to India's GDP evolved?
--   How does government allocation compare with actual expenditure?
--   What does the data indicate about enterprise growth and financial
-    stress?
--   How important are MSMEs as a source of employment?
--   Is there an observable relationship between the number of MSMEs and
-    state-level unemployment?
--   How are MSME imports and exports distributed across enterprise
-    categories and trading partners?
--   Which states, products and enterprise categories are prominent in
-    MSME exports?
--   What does the analysis suggest about enterprise expansion and
-    graduation from micro to small and medium categories?
+- Examine how the MSME sector's contribution to India's GDP has evolved.
+- Compare government allocation with actual expenditure.
+- Explore enterprise growth and financial stress.
+- Analyse the role of MSMEs in employment generation.
+- Examine the relationship between MSME numbers and state-level unemployment.
+- Explore MSME imports and exports across enterprise categories and trading partners.
+- Identify prominent states and products in MSME exports.
+- Understand enterprise expansion and graduation from micro to small and medium categories.
 
-------------------------------------------------------------------------
+---
 
 ## 🧭 Dashboard Walkthrough
 
@@ -50,263 +41,202 @@ The dashboard is organised around the following analytical areas.
 
 ### 1. 📈 Government Expenditure and GDP Contribution
 
-This section examines public spending on the MSME sector alongside its
-contribution to the domestic economy.
+This section examines public spending on the MSME sector alongside its contribution to the domestic economy.
 
-**Visuals and indicators include:** - Budgetary allocation compared with
-actual government expenditure. - Year-wise expenditure trends. - MSME
-contribution to GDP. - Enterprise growth indicators. - Non-performing
-asset (NPA) analysis.
+**Key indicators:**
+- Budgetary allocation compared with actual government expenditure.
+- Year-wise expenditure trends.
+- MSME contribution to GDP.
+- Enterprise growth indicators.
+- Non-performing asset (NPA) analysis.
 
-**Why it matters:** Comparing budget allocation with actual expenditure
-helps examine implementation, while GDP and NPA indicators place
-sectoral growth alongside financial conditions.
+**Why it matters:** Comparing budget allocation with actual expenditure helps examine implementation, while GDP and NPA indicators place sectoral growth alongside financial conditions.
 
 ### 2. 👥 Employment and State-Level Analysis
 
-This section explores the employment role of MSMEs and differences
-across Indian states.
+This section explores the employment role of MSMEs and differences across Indian states.
 
-**Visuals and indicators include:** - Employment generated by MSMEs over
-time. - State-wise comparison of MSME numbers and unemployment rates. -
-Scatter plot with a trendline to explore the relationship between MSME
-presence and unemployment. - Geographic comparison across states and
-Union Territories.
+**Key indicators:**
+- Employment generated by MSMEs over time.
+- State-wise comparison of MSME numbers and unemployment rates.
+- Scatter plot with a trendline to explore the relationship between MSME presence and unemployment.
+- Geographic comparison across states and Union Territories.
 
-**Why it matters:** MSMEs are often associated with labour-intensive and
-geographically dispersed economic activity. State-level comparisons help
-explore whether regions with a larger MSME base also show different
-employment outcomes.
+**Why it matters:** MSMEs are associated with labour-intensive and geographically dispersed economic activity. State-level comparisons help explore whether regions with a larger MSME base also show different employment outcomes.
 
-*The relationship shown in the dashboard is descriptive and
-correlational; it does not by itself establish that MSME growth causes a
-change in unemployment.*
+*The relationship shown in the dashboard is descriptive and correlational; it does not by itself establish that MSME growth causes a change in unemployment.*
 
 ### 3. 🌐 International Trade: Imports and Exports
 
-This section examines the participation of Indian MSMEs in international
-trade.
+This section examines the participation of Indian MSMEs in international trade.
 
-**Visuals and indicators include:** - Imports and exports by micro,
-small and medium enterprises. - Country-wise distribution of imports and
-exports. - Country slicer for interactive comparisons. - Trade surplus
-indicator. - Comparison of enterprise categories in international trade.
+**Key indicators:**
+- Imports and exports by micro, small and medium enterprises.
+- Country-wise distribution of imports and exports.
+- Country slicer for interactive comparisons.
+- Trade surplus indicator.
+- Comparison of enterprise categories in international trade.
 
-**Why it matters:** The analysis helps explore the role of MSMEs in
-export earnings, import dependence and India's connections with
-international markets.
+**Why it matters:** The analysis helps explore the role of MSMEs in export earnings, import dependence and India's connections with international markets.
 
 ### 4. 📦 Export Composition and Performance
 
-This section examines the composition and geographical distribution of
-MSME exports.
+This section examines the composition and geographical distribution of MSME exports.
 
-**Visuals and indicators include:** - Export trends by micro, small and
-medium enterprises. - MSME exports as a share of India's overall
-exports. - Product-wise export comparisons. - Top exporting states and
-regional clusters. - Geographic visualisation of export activity.
+**Key indicators:**
+- Export trends by micro, small and medium enterprises.
+- MSME exports as a share of India's overall exports.
+- Product-wise export comparisons.
+- Top exporting states and regional clusters.
+- Geographic visualisation of export activity.
 
-**Why it matters:** Export performance is not uniform across enterprise
-categories, products or regions. This section helps identify the
-concentration of activity and the importance of specialised industrial
-clusters.
+**Why it matters:** Export performance is not uniform across enterprise categories, products or regions. This section helps identify the concentration of activity and the importance of specialised industrial clusters.
 
-------------------------------------------------------------------------
+---
 
 ## 🔎 Selected Observations from the Dashboard
 
-The accompanying analysis highlights several patterns worth examining
-further:
+The analysis highlights several patterns worth examining further:
 
--   **GDP contribution:** The report's time-series visualisation shows
-    an increase in the MSME sector's contribution to GDP over the period
-    covered.
--   **Financial health:** NPA indicators provide a contrasting view of
-    financial stress alongside the sector's growing economic
-    contribution.
--   **Employment:** The dashboard explores employment generation over
-    time and differences across states.
--   **State-level relationship:** The report's scatter plot indicates a
-    negative correlation of approximately **−0.34** between the number
-    of MSMEs and unemployment rate in the dataset. This is a moderate
-    descriptive association, not proof of causation.
--   **Enterprise categories:** Medium enterprises account for a
-    substantial share of the imports and exports represented in the
-    international-trade visuals.
--   **Trade partners:** The country comparisons show differing patterns
-    across trading partners, including a larger import share associated
-    with China and a larger export share associated with the United
-    States in the dataset.
--   **Export geography:** The state-level map highlights the
-    concentration of MSME export activity in established industrial and
-    commercial centres.
+- **GDP contribution:** The report's time-series visualisation shows an increase in the MSME sector's contribution to GDP over the period covered.
+- **Financial health:** NPA indicators provide a contrasting view of financial stress alongside the sector's economic contribution.
+- **Employment:** The dashboard explores employment generation over time and differences across states.
+- **State-level relationship:** The report's scatter plot indicates a negative correlation of approximately **−0.34** between the number of MSMEs and unemployment rate in the dataset. This is a moderate descriptive association, not proof of causation.
+- **Enterprise categories:** Medium enterprises account for a substantial share of the imports and exports represented in the international-trade visuals.
+- **Trade partners:** The country comparisons show differing patterns across trading partners, including a larger import share associated with China and a larger export share associated with the United States in the dataset.
+- **Export geography:** The state-level map highlights the concentration of MSME export activity in established industrial and commercial centres.
 
-These observations should be interpreted in the context of the dataset's
-coverage, time period, definitions and units.
+These observations should be interpreted in the context of the dataset's coverage, time period, definitions and units.
 
-------------------------------------------------------------------------
+---
 
 ## 📊 Key Measures and Concepts
 
-  -----------------------------------------------------------------------
-  Indicator                           What it helps examine
-  ----------------------------------- -----------------------------------
-  MSME contribution to GDP            The sector's contribution to
-                                      domestic economic output
+| Indicator | What it helps examine |
+|---|---|
+| MSME Contribution to GDP | The sector's contribution to domestic economic output |
+| Budgetary Allocation | Government funds allocated for MSME-related purposes |
+| Actual Expenditure | Government spending recorded against allocations |
+| Enterprise Growth | Changes in the number of MSMEs |
+| NPAs | Financial stress reflected in non-performing assets |
+| Employment Generated | Employment associated with the MSME sector |
+| State-wise MSME Count | Geographic distribution of enterprises |
+| Imports and Exports | International trade activity associated with MSMEs |
+| Trade Balance | Difference between exports and imports |
+| Export Share | MSME exports as a proportion of India's total exports |
 
-  Budgetary allocation                Government funds announced or
-                                      allocated for MSME-related purposes
+*Exact definitions, units and source periods should be checked against the Power BI model and original datasets before using individual figures in external publications.*
 
-  Actual expenditure                  Government spending recorded
-                                      against allocations
-
-  Enterprise growth                   Changes in the number of MSMEs
-
-  NPAs                                Financial stress reflected in
-                                      non-performing assets
-
-  Employment generated                Employment associated with the MSME
-                                      sector
-
-  State-wise MSME count               Geographic distribution of
-                                      enterprises
-
-  Imports and exports                 International trade activity
-                                      associated with MSMEs
-
-  Trade balance / surplus             Difference between exports and
-                                      imports
-
-  Export share                        MSME exports as a proportion of
-                                      India's total exports
-  -----------------------------------------------------------------------
-
-*Exact definitions, units and source periods should be checked against
-the Power BI model and original datasets before using individual figures
-in external publications.*
-
-------------------------------------------------------------------------
+---
 
 ## 🛠️ Tools and Analytical Techniques
 
-**Primary tool** - Microsoft Power BI
+**Primary Tool**
+- Microsoft Power BI
 
-**Visualisation and analysis** - KPI cards - Clustered and stacked
-column charts - Line charts - Combo charts with secondary axes - Scatter
-plots and trendlines - Donut and pie charts - Geographic maps and bubble
-maps - Slicers and interactive filters - Comparative and time-series
-analysis
+**Visualisation and Analysis**
+- KPI Cards
+- Clustered and Stacked Column Charts
+- Line Charts
+- Combo Charts with Secondary Axes
+- Scatter Plots and Trendlines
+- Donut and Pie Charts
+- Geographic Maps and Bubble Maps
+- Slicers and Interactive Filters
+- Comparative and Time-Series Analysis
+
+---
 
 ## 🧩 How to Explore the Dashboard
 
-1.  Start with the government expenditure and GDP contribution section.
-2.  Compare budgetary allocation with actual expenditure.
-3.  Explore the employment section and review the state-wise visuals.
-4.  Use the scatter plot to examine the relationship between MSME
-    presence and unemployment.
-5.  Move to international trade and compare imports and exports by
-    enterprise category.
-6.  Apply the country slicer to examine trade-partner patterns.
-7.  Explore export composition by product and state.
-8.  Review the overall patterns and consider the policy questions they
-    raise.
+1. Start with the government expenditure and GDP contribution section.
+2. Compare budgetary allocation with actual expenditure.
+3. Explore the employment section and review the state-wise visuals.
+4. Use the scatter plot to examine the relationship between MSME presence and unemployment.
+5. Move to international trade and compare imports and exports by enterprise category.
+6. Apply the country slicer to examine trade-partner patterns.
+7. Explore export composition by product and state.
+8. Review the overall patterns and consider the policy questions they raise.
 
-------------------------------------------------------------------------
+---
 
 ## 💡 Policy Perspective: From Enterprise Creation to Enterprise Growth
 
-An important question emerging from this analysis is whether policy
-should focus only on increasing the number of MSMEs or also on helping
-existing enterprises expand.
+An important question emerging from this analysis is whether policy should focus only on increasing the number of MSMEs or also on helping existing enterprises expand.
 
-The transition of enterprises from micro to small and from small to
-medium can be important for improving productivity, employment capacity,
-output and export competitiveness.
+The transition of enterprises from micro to small and from small to medium can be important for improving productivity, employment capacity, output and export competitiveness.
 
 This raises several policy considerations:
 
--   Improving access to formal and affordable credit.
--   Supporting technology adoption and productivity improvements.
--   Strengthening market access and export capabilities.
--   Improving infrastructure and industrial-cluster support.
--   Addressing delayed payments and financial stress.
--   Helping enterprises build the capacity to scale.
+- Improving access to formal and affordable credit.
+- Supporting technology adoption and productivity improvements.
+- Strengthening market access and export capabilities.
+- Improving infrastructure and industrial-cluster support.
+- Addressing delayed payments and financial stress.
+- Helping enterprises build the capacity to scale.
 
-**The broader policy question:** How can India strengthen the capacity
-of existing MSMEs to grow, become more productive and move into higher
-enterprise categories?
+**The broader policy question:**
 
-------------------------------------------------------------------------
+How can India strengthen the capacity of existing MSMEs to grow, become more productive and move into higher enterprise categories?
+
+---
 
 ## 🚧 Scope for Further Analysis
 
 Possible extensions to the dashboard include:
 
--   More consistent year-wise and state-wise datasets.
--   A deeper analysis of enterprise graduation between micro, small and
-    medium categories.
--   Tax contribution by enterprise category.
--   More detailed classification of the "Others" category in trade data.
--   Sector-wise productivity and output analysis.
--   Credit access, delayed payments and financial constraints.
--   Comparison of export performance with employment and investment
-    trends.
+- More consistent year-wise and state-wise datasets.
+- Deeper analysis of enterprise graduation between micro, small and medium categories.
+- Tax contribution by enterprise category.
+- More detailed classification of the "Others" category in trade data.
+- Sector-wise productivity and output analysis.
+- Credit access, delayed payments and financial constraints.
+- Comparison of export performance with employment and investment trends.
 
-------------------------------------------------------------------------
+---
 
 ## 📁 Repository Contents
 
-  File or folder          Description
-  ----------------------- -----------------------------------------------------
-  `README.md`             Project overview and dashboard documentation
-  `MSME Dashboard.pbix`   Power BI report file
-  `images/`               Dashboard screenshots, if included
-  `data/`                 Supporting datasets, if redistribution is permitted
+| File or Folder | Description |
+|---|---|
+| `README.md` | Project overview and dashboard documentation |
+| `MSME Dashboard.pbix` | Power BI report file |
+| `images/` | Dashboard screenshots |
+| `data/` | Supporting datasets, if redistribution is permitted |
+
+---
 
 ## 📚 Data and Reference Sources
 
 The project report identifies the following sources:
 
--   [Ministry of Micro, Small and Medium
-    Enterprises](https://msme.gov.in/)
--   [Department of Commerce](https://www.commerce.gov.in/)
--   [Press Information Bureau](https://www.pib.gov.in/)
--   [Union Budget of India](https://www.indiabudget.gov.in/)
--   Directorate General of Commercial Intelligence and Statistics
-    (DGCIS), including the *Merchandise EXIM Status Report of India's
-    MSME Sector*.
+- [Ministry of Micro, Small and Medium Enterprises](https://msme.gov.in/)
+- [Department of Commerce](https://www.commerce.gov.in/)
+- [Press Information Bureau](https://www.pib.gov.in/)
+- [Union Budget of India](https://www.indiabudget.gov.in/)
+- Directorate General of Commercial Intelligence and Statistics (DGCIS), including the *Merchandise EXIM Status Report of India's MSME Sector*.
 
-Please consult the original publications for the relevant reference
-year, definitions and data revisions.
+Please consult the original publications for the relevant reference year, definitions and data revisions.
 
-------------------------------------------------------------------------
+---
 
 ## 👤 Project Information
 
-  -----------------------------------------------------------------------
-  Attribute                           Details
-  ----------------------------------- -----------------------------------
-  Project                             MSME Sector in India
+| Attribute | Details |
+|---|---|
+| Project | MSME Sector in India |
+| Country | India |
+| Domain | Economics, Business Intelligence and Public Policy |
+| Tool | Microsoft Power BI |
+| Focus | GDP, Government Expenditure, Employment and International Trade |
+| Project Type | Economic Data Analysis and Interactive Visualisation |
 
-  Country                             India
+---
 
-  Domain                              Economics, Business Intelligence
-                                      and Public Policy
+<div align="center">
 
-  Tool                                Microsoft Power BI
-
-  Focus                               GDP, government expenditure,
-                                      employment and international trade
-
-  Project type                        Economic data analysis and
-                                      interactive visualisation
-  -----------------------------------------------------------------------
-
-------------------------------------------------------------------------
-
-::: {align="center"}
 ### Beyond the number of enterprises: understanding their contribution to India's growth.
 
-*Exploring the MSME sector through economic data and interactive
-visualisation.*
-:::
+*Exploring the MSME sector through economic data and interactive visualisation.*
+
+</div>
